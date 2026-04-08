@@ -1,0 +1,13 @@
+[app]
+name = "Seismograph"
+category = "Apps"
+
+[entry]
+class = "SeismographApp"
+
+[metadata]
+author = "webboggles"
+license = "MIT"
+url = "https://www.github.com/webboggles/tildagon-seismograph"
+description = "IMU seismograph with live waveform, auto-scaling, Richter readout, and axis cycling."
+version = "1.0.0"
