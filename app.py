@@ -1,3 +1,8 @@
+# Seismograph for Tildagon Badge
+# Author: webboggles (weborder.uk)
+# Licence: CC-BY-NC-4.0
+# Source: https://github.com/webboggles/tildagon-seismograph
+
 import app
 import imu
 import math
